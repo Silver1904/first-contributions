@@ -18,7 +18,9 @@
 - [Zihan Zhu](https://github.com/zihanz2025)
 - [Vaibhav Umbarkar](https://github.com/vaibhav-umbarkar)
 - [Vaishnavi](https://github.com/Vaishnavinayak08)
-- [Rahul Soni](https://github.com/grksoni)
+- [Rahul Soni](https://github.com/
+grksoni)
+-[jesus-almonte](https://github.com/Silver1904)
 - [Arthur Campana] (https://github.com/arthurcampana)
 - [anjali-ojha17](https://github.com/anjali-ojha17)
 - [Kavinila_L](https://github.com/KavinilaLoganathan-2507)
